@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="140dp"
+    android:viewportWidth="120"
+    android:viewportHeight="140">
+    <!-- Outer Shield Background (Maroon) -->
+    <path
+        android:pathData="M60,10 L105,25 C105,80 85,120 60,135 C35,120 15,80 15,25 Z"
+        android:fillColor="#7A1C24"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="3"/>
+    <!-- Inner Border (Gold) -->
+    <path
+        android:pathData="M60,16 L99,29 C99,76 81,114 60,127 C39,114 21,76 21,29 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="1.5"/>
+    <!-- Lion/Woman Shield Icon -->
+    <path
+        android:pathData="M60,45 C50,45 42,53 42,63 C42,75 60,95 60,95 C60,95 78,75 78,63 C78,53 70,45 60,45 Z"
+        android:fillColor="#FFD700"/>
+</vector>

@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Shield Container with Gradient -->
+    <path
+        android:pathData="M54,22 C68,22 80,26 80,26 C80,52 68,74 54,86 C40,74 28,52 28,26 C28,26 40,22 54,22 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="28"
+                android:startY="22"
+                android:endX="80"
+                android:endY="86"
+                android:type="linear">
+                <item android:color="#E91E63" android:offset="0.0" />
+                <item android:color="#D81B60" android:offset="0.5" />
+                <item android:color="#AD1457" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Woman Silhouette & Route Pin Inside Shield -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 C57.866,34 61,37.134 61,41 C61,44.866 57.866,48 54,48 C50.134,48 47,44.866 47,41 C47,37.134 50.134,34 54,34 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,51 C46.5,51 40,55 40,60 L40,65 C43.8,69.5 48.5,73 54,75 C59.5,73 64.2,69.5 68,65 L68,60 C68,55 61.5,51 54,51 Z" />
+    <!-- Glowing Route Dot -->
+    <path
+        android:fillColor="#FF80AB"
+        android:pathData="M54,41 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+</vector>
+
