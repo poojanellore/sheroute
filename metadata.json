@@ -1,0 +1,6 @@
+{
+  "name": "SheRoute",
+  "description": "AI-Powered Safest Route Navigation app providing time-aware predictive risk scoring, explainable safety metrics, live journey sharing with deviation alerts, and an interactive AI safety chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
